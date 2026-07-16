@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Migration History</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <h1>Migration History</h1>
+
+    <table>
+
+        <thead>
+
+        <tr>
+
+            <th>ID</th>
+
+            <th>File</th>
+
+            <th>Started</th>
+
+            <th>Status</th>
+
+            <th>Success</th>
+
+            <th>Failed</th>
+
+        </tr>
+
+        </thead>
+
+        <tbody>
+
+        {% for job in jobs %}
+
+        <tr>
+
+            <td>{{ job["id"] }}</td>
+
+            <td>{{ job["filename"] }}</td>
+
+            <td>{{ job["started_at"] }}</td>
+
+            <td>{{ job["status"] }}</td>
+
+            <td>{{ job["successful_records"] }}</td>
+
+            <td>{{ job["failed_records"] }}</td>
+
+        </tr>
+
+        {% endfor %}
+
+        </tbody>
+
+    </table>
+
+    <br>
+
+    <a href="/dashboard">
+
+        ← Dashboard
+
+    </a>
+
+</div>
+
+</body>
+
+</html>

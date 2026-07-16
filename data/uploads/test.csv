@@ -1,0 +1,16 @@
+﻿name,email,phone
+Alex Mercer,alex@argano-demo.com,1234567890
+Sarah Connor,s.connor@enterprise.org,9876543210
+John Smith,john.smith@gmail.com,9998887776
+Emma Watson,emma.watson@company.com,8887776665
+Bruce Wayne,,5559991111
+Malformed User,wrong-email-format,5550192
+Tony Stark,tony.stark@starkindustries.com,987654321A
+A,a@gmail.com,9998887777
+Peter Parker,peter.parker@dailybugle.com,9876543211
+Natasha Romanoff,natasha.romanoff@shield.gov,9876543212
+Steve Rogers,steve.rogers@avengers.org,9876543213
+Clark Kent,clark.kent@dailyplanet.com,9876543214
+Diana Prince,diana.prince@themyscira.org,9876543215
+Barry Allen,barry.allen@ccpd.gov,9876543216
+Logan,logan@xmen.org,9876543217

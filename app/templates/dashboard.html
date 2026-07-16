@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Dashboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <h1>Enterprise Migration Portal</h1>
+
+    <h3>Welcome {{ username }}</h3>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h2>Upload CSV</h2>
+
+            <p>Upload client data for migration.</p>
+
+            <a href="/upload">Open</a>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Migration History</h2>
+
+            <p>View previous migration jobs.</p>
+
+            <a href="/history">Open</a>
+
+        </div>
+
+    </div>
+
+    <br>
+
+    <a class="logout" href="/logout">
+        Logout
+    </a>
+
+</div>
+
+</body>
+
+</html>
